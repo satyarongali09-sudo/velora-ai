@@ -1,0 +1,28 @@
+   ▲ Next.js 15.5.22
+   - Local:        http://localhost:3000
+   - Network:      http://172.30.225.148:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 6.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 21.1s (1616 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 10.2s (1875 modules)
+ GET /login 200 in 11218ms
+ ○ Compiling /sign-up ...
+ ✓ Compiled /sign-up in 2.4s (2069 modules)
+ GET /sign-up 200 in 3124ms
+ ○ Compiling /forgot-password ...
+ ✓ Compiled /forgot-password in 992ms (2077 modules)
+ GET /forgot-password 200 in 1513ms
+ GET /forgot-password 200 in 121ms
+ GET / 200 in 361ms
+ GET / 200 in 292ms
+ GET /login 200 in 294ms
+ GET /sign-up 200 in 126ms
+ GET /forgot-password 200 in 118ms
+ GET / 200 in 233ms
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 889ms (173 modules)
+ GET /login 200 in 89ms

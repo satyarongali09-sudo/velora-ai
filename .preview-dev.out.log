@@ -1,0 +1,47 @@
+
+> velora@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.22
+   - Local:        http://localhost:3000
+   - Network:      http://172.30.225.148:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.6s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 2.5s (173 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 7s (908 modules)
+ GET /login 200 in 971ms
+ GET /login 200 in 7535ms
+ GET /login 200 in 100ms
+ ○ Compiling /sign-up ...
+ ✓ Compiled /sign-up in 1213ms (1117 modules)
+ GET /sign-up 200 in 3099ms
+ ✓ Compiled /forgot-password in 322ms (1111 modules)
+ GET /forgot-password 200 in 536ms
+ ✓ Compiled /auth/callback in 330ms (1128 modules)
+ GET /auth/callback 307 in 476ms
+ ○ Compiling /mcqueen ...
+ ✓ Compiled /mcqueen in 2.2s (2000 modules)
+ GET /mcqueen 200 in 7950ms
+ GET /login 200 in 751ms
+ GET /login 200 in 90ms
+ ○ Compiling / ...
+ ✓ Compiled / in 3.7s (1944 modules)
+ GET / 200 in 7866ms
+ ✓ Compiled in 849ms (800 modules)
+ GET / 200 in 106ms
+ ✓ Compiled in 735ms (1958 modules)
+ GET / 200 in 224ms
+ ✓ Compiled in 437ms (1958 modules)
+ GET / 200 in 177ms
+ ✓ Compiled in 413ms (1960 modules)
+ GET / 200 in 146ms
+ ✓ Compiled in 467ms (1960 modules)
+ GET / 200 in 207ms
+ ✓ Compiled in 531ms (1960 modules)
+ GET / 200 in 181ms
+ ✓ Compiled in 955ms (1960 modules)
+ GET / 200 in 323ms

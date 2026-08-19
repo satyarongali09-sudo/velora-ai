@@ -1,0 +1,15 @@
+
+> velora@1.0.0 dev
+> next dev --port 3001
+
+   ▲ Next.js 15.5.22
+   - Local:        http://localhost:3001
+   - Network:      http://172.30.225.148:3001
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1410ms
+ ✓ Compiled /middleware in 243ms (173 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 2.2s (908 modules)
+ GET /login?next=%2Fmcqueen&error=session 200 in 2695ms

@@ -1,0 +1,66 @@
+
+> velora@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.22
+   - Local:        http://localhost:3000
+   - Network:      http://172.30.225.148:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 577ms (173 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 1814ms (894 modules)
+ GET /login 200 in 2560ms
+ GET /login 200 in 109ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.1s (1858 modules)
+ GET / 200 in 2940ms
+ GET /login?next=%2F&error=session 200 in 474ms
+ GET /login?error=callback 200 in 216ms
+ GET /login?next=%2F&error=session 200 in 202ms
+ GET /login?error=callback 200 in 445ms
+ GET /login?error=callback 200 in 453ms
+ POST /login?error=callback 303 in 187ms
+ ○ Compiling /auth/callback ...
+ ✓ Compiled /auth/callback in 4.5s (1875 modules)
+ GET /auth/callback?code=41547425-c957-44bf-ae1a-979cb30523a8 307 in 6360ms
+ GET / 200 in 1420ms
+ GET /login?next=%2F&error=session 200 in 435ms
+ POST /login?next=%2F&error=session 303 in 105ms
+ ✓ Compiled in 3.4s (779 modules)
+ ✓ Compiled in 352ms (779 modules)
+ ✓ Compiled in 345ms (779 modules)
+ ✓ Compiled in 343ms (779 modules)
+ ✓ Compiled in 211ms (779 modules)
+ ✓ Compiled in 284ms (779 modules)
+ ✓ Compiled in 283ms (779 modules)
+ ✓ Compiled in 347ms (779 modules)
+ ✓ Compiled in 276ms (779 modules)
+ ✓ Compiled in 454ms (779 modules)
+ ✓ Compiled in 223ms (779 modules)
+ ✓ Compiled in 583ms (779 modules)
+ ✓ Compiled in 265ms (779 modules)
+ ✓ Compiled in 175ms (779 modules)
+ ✓ Compiled in 1327ms (1861 modules)
+ ✓ Compiled in 3s (2121 modules)
+ ✓ Compiled in 1006ms (2121 modules)
+ ✓ Compiled in 589ms (2121 modules)
+ ✓ Compiled in 696ms (2121 modules)
+ ✓ Compiled in 1660ms (2121 modules)
+ GET / 200 in 1073ms
+ POST / 200 in 160ms
+ POST / 200 in 474ms
+ POST / 200 in 142ms
+ GET / 200 in 191ms
+ POST / 200 in 79ms
+ GET / 200 in 104ms
+ POST / 200 in 85ms
+ POST / 200 in 212ms
+ POST / 200 in 107ms
+ GET / 200 in 129ms
+ POST / 200 in 78ms
+ POST / 200 in 243ms
+ POST / 200 in 81ms

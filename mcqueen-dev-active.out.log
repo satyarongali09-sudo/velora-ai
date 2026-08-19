@@ -1,0 +1,43 @@
+
+> velora@1.0.0 dev
+> next dev --hostname 127.0.0.1 --port 3001
+
+   ▲ Next.js 15.5.22
+   - Local:        http://127.0.0.1:3001
+   - Network:      http://127.0.0.1:3001
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.3s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 572ms (173 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 4s (908 modules)
+ GET /login?next=%2Fmcqueen&error=session 200 in 4845ms
+ GET /login?next=%2Fmcqueen&error=session 200 in 86ms
+ GET /login?next=%2Fmcqueen&error=session 200 in 58ms
+ GET /login?next=%2Fmcqueen&error=session 200 in 55ms
+ ✓ Compiled in 551ms (473 modules)
+ GET /login?next=%2Fmcqueen&error=session 200 in 124ms
+ ○ Compiling /mcqueen ...
+ ✓ Compiled /mcqueen in 3.1s (1766 modules)
+ GET /mcqueen 200 in 3598ms
+ GET /mcqueen 200 in 137ms
+ GET /mcqueen 200 in 214ms
+ GET /mcqueen 200 in 141ms
+ GET /mcqueen 200 in 202ms
+ GET /mcqueen 200 in 67021ms
+ GET /mcqueen 200 in 631ms
+ GET /mcqueen 200 in 30315ms
+ GET /mcqueen 200 in 599ms
+ GET /mcqueen 200 in 596ms
+ ✓ Compiled in 2.4s (901 modules)
+ ✓ Compiled in 1890ms (728 modules)
+ GET /mcqueen 200 in 1925ms
+ GET /login?next=%2Fmcqueen&error=session 200 in 2320ms
+ GET /login?next=%2Fmcqueen&error=session 200 in 417ms
+ ✓ Compiled in 1433ms (728 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.5s (1327 modules)
+ GET /login?next=%2Fmcqueen&error=session 404 in 3344ms
+ GET /login?next=%2Fmcqueen&error=session 200 in 1508ms

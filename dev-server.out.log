@@ -1,0 +1,80 @@
+
+> nexus-ai@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.22
+   - Local:        http://localhost:3000
+   - Network:      http://172.30.225.148:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1950ms
+ ○ Compiling / ...
+ ✓ Compiled / in 6.6s (1572 modules)
+ GET / 200 in 1437ms
+ GET / 200 in 136ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 704ms (1586 modules)
+ GET /login 307 in 949ms
+ ✓ Compiled /signup in 286ms (1574 modules)
+ GET /signup 307 in 516ms
+ ✓ Compiled /sign-up in 308ms (1576 modules)
+ GET /sign-up 307 in 454ms
+ ✓ Compiled /forgot-password in 242ms (1578 modules)
+ GET /forgot-password 307 in 406ms
+ ○ Compiling /auth/callback ...
+ ✓ Compiled /auth/callback in 1145ms (1658 modules)
+ GET /auth/callback 307 in 1408ms
+ GET / 200 in 336ms
+ GET /login 307 in 80ms
+ GET / 200 in 201ms
+ GET / 200 in 220ms
+ GET /signup 307 in 75ms
+ GET /sign-up 307 in 88ms
+ GET / 200 in 130ms
+ GET /sign-up 307 in 73ms
+ GET / 200 in 158ms
+ GET /forgot-password 307 in 92ms
+ GET / 200 in 147ms
+ GET / 200 in 126ms
+ ✓ Compiled in 472ms (731 modules)
+ ✓ Compiled in 463ms (1573 modules)
+ ✓ Compiled in 162ms (1573 modules)
+ ✓ Compiled in 215ms (731 modules)
+ ✓ Compiled in 99ms (731 modules)
+ ✓ Compiled in 227ms (1573 modules)
+ ✓ Compiled in 87ms (279 modules)
+ ✓ Compiled in 71ms (292 modules)
+ ✓ Compiled in 78ms (292 modules)
+ ✓ Compiled in 74ms (279 modules)
+ ✓ Compiled in 70ms (292 modules)
+ ○ Compiling /_error ...
+ GET / 500 in 3699ms
+ GET / 500 in 255ms
+ GET / 500 in 225ms
+ ✓ Compiled /_error in 163ms (445 modules)
+ GET / 500 in 29ms
+ ✓ Compiled in 147ms (445 modules)
+ GET / 500 in 157ms
+ GET / 200 in 83ms
+ GET / 500 in 56ms
+ ✓ Compiled in 131ms (445 modules)
+ GET / 500 in 148ms
+ GET / 200 in 60ms
+ GET / 500 in 50ms
+ ✓ Compiled in 1658ms (1920 modules)
+ GET / 200 in 100ms
+ GET / 200 in 141ms
+ ✓ Compiled in 1955ms (1920 modules)
+ GET / 500 in 1248ms
+ GET / 500 in 123ms
+ GET / 500 in 1617ms
+ GET / 500 in 74ms
+ ✓ Compiled in 511ms (1920 modules)
+ ✓ Compiled in 361ms (1920 modules)
+ ✓ Compiled in 263ms (1920 modules)
+ ✓ Compiled in 557ms (1920 modules)
+ ✓ Compiled in 387ms (1920 modules)
+ ✓ Compiled in 1348ms (1920 modules)
+
+C:\Users\satya\OneDrive\Desktop\projects\Personal AI Life Dashboard>
